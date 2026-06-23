@@ -27,12 +27,11 @@
 
  git clone https://github.com/juliagrigoreva/json-re.git
 
- 
 2. Подготовка файлов
 
-Убедитесь, что в папке проекта находятся файлы email_parser.py и server.log.
+Убедитесь, что в папке проекта находятся файлы email_parser.py и email.json.
 
-Пример формата лога в server.log:
+Пример формата лога в email.json:
 
 {"timestamp": "12:00:05", "status": "success", "msg": "User alex_99@gmail.com successfully registered."}
 
@@ -42,9 +41,7 @@
 
 python email_parser.py
 
-——————————
-
-📊 Пример вывода в консоль
+# Пример вывода в консоль
 
 При успешном запуске программа выведет статус обработки каждой строки и итоговый список найденных адресов:
 
